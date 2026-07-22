@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title description">
+  <title id="title">Prompt study ready to generate</title>
+  <desc id="description">An abstract demo placeholder with a moon, stars, water, and soft focus light.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17223b"/>
+      <stop offset="0.52" stop-color="#40577a"/>
+      <stop offset="1" stop-color="#cf795f"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#223a55"/>
+      <stop offset="1" stop-color="#0c1626"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff7d6" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff7d6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#sky)"/>
+  <circle cx="835" cy="315" r="205" fill="url(#glow)" filter="url(#blur)"/>
+  <circle cx="835" cy="315" r="96" fill="#fff5d8"/>
+  <g fill="#fff" opacity=".7">
+    <circle cx="170" cy="205" r="4"/><circle cx="286" cy="330" r="3"/><circle cx="430" cy="176" r="5"/>
+    <circle cx="562" cy="278" r="3"/><circle cx="1010" cy="178" r="4"/><circle cx="1085" cy="395" r="3"/>
+  </g>
+  <path d="M0 630C180 568 305 665 462 614s284-7 420 20 223-24 318-4v570H0Z" fill="url(#water)"/>
+  <g fill="none" stroke="#91d6d0" stroke-linecap="round" opacity=".42">
+    <path d="M120 790c205-65 370 62 570 0s290 20 412-10" stroke-width="10"/>
+    <path d="M42 910c250-72 390 66 650 3s334 13 470-12" stroke-width="5"/>
+    <path d="M154 1034c180-42 326 35 530-7s310 20 398-2" stroke-width="3"/>
+  </g>
+  <g transform="translate(76 1040)">
+    <rect width="360" height="58" rx="29" fill="#0a1220" fill-opacity=".72"/>
+    <circle cx="33" cy="29" r="9" fill="#e5a56d"/>
+    <text x="57" y="37" fill="#fff" font-family="system-ui, sans-serif" font-size="24" letter-spacing="1.5">READY TO GENERATE</text>
+  </g>
+</svg>

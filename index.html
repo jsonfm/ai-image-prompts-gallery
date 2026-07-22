@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <script>
+      try {
+        if (localStorage.getItem('promptframe:theme') === '"dark"') document.documentElement.classList.add('dark');
+      } catch (_) { /* Light is the safe default when storage is unavailable. */ }
+    </script>
+    <meta name="description" content="Explore AI image prompts and learn photography concepts visually." />
+    <title>PromptFrame — Visual AI Prompt Lab</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
